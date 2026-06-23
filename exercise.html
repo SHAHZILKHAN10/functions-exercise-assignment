@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 1</title>
+</head>
+<body>
+
+    <h1 id="marks-text">Marks: 50</h1>
+
+    <button id="add-btn">Add Bonus Marks</button>
+    <button id="minus-btn">Deduct Marks</button>
+
+    <script>
+        let marks = 50;
+
+        const marksText = document.querySelector("#marks-text");
+        const addBtn = document.querySelector("#add-btn");
+        const minusBtn = document.querySelector("#minus-btn");
+
+        function addBonus() {
+            marks = marks + 5;
+            marksText.textContent = "Marks: " + marks;
+        }
+
+        function deductMarks() {
+            marks = marks - 5;
+            marksText.textContent = "Marks: " + marks;
+        }
+
+        addBtn.addEventListener("click", addBonus);
+        minusBtn.addEventListener("click", deductMarks);
+    </script>
+
+</body>
+</html>

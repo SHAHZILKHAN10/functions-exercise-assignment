@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise 2</title>
+</head>
+<body>
+
+    <h1 id="age-display">Age: 18</h1>
+
+    <button id="btn-birthday">Birthday</button>
+    <button id="btn-back">Go Back One Year</button>
+
+    <script>
+        let age = 18;
+
+        const ageDisplay = document.querySelector("#age-display");
+        const btnBirthday = document.querySelector("#btn-birthday");
+        const btnBack = document.querySelector("#btn-back");
+
+        function incrementAge() {
+            age = age + 1;
+            ageDisplay.innerHTML = "Age: " + age;
+        }
+
+        function decrementAge() {
+            age = age - 1;
+            ageDisplay.innerHTML = "Age: " + age;
+        }
+
+        btnBirthday.addEventListener("click", incrementAge);
+        btnBack.addEventListener("click", decrementAge);
+    </script>
+
+</body>
+</html>
